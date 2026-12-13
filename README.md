@@ -50,3 +50,5 @@ Crash the Transfer Service on purpose, Right after the wallet Put a hold on Alic
 4. **Shiping:** Docker(*localinfra, Images*) | GithubActions(*CI on every push*) | k6(*load tests*) | Kubernetes(*deploys*)
 
 > No web framework, no ORM
+
+## Project Structure
